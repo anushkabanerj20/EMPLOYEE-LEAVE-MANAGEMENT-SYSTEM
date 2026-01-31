@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Employee Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-box">
+    <h1 class="app-title">Employee Leave Management System</h1>
+    <p class="app-subtitle">HyScaler Assignment</p>
+ 
+    <h2>Employee Dashboard</h2>
+
+    <!-- Dynamic Leave Balance -->
+    <p><strong>Leave Balance</strong></p>
+    <p>Vacation: <span id="vacationBalance">0</span> days</p>
+    <p>Sick: <span id="sickBalance">0</span> days</p>
+
+    <hr>
+
+    <!-- Leave Request Form -->
+    <h3>Apply for Leave</h3>
+
+    <select id="leaveType">
+      <option value="">Select Leave Type</option>
+      <option value="Vacation">Vacation</option>
+      <option value="Sick">Sick</option>
+    </select>
+
+    <input type="date" id="startDate">
+    <input type="date" id="endDate">
+
+    <button onclick="applyLeave()">Submit Leave</button>
+
+    <hr>
+
+    <!-- Leave Status Section -->
+    <h3>My Leave Requests</h3>
+    <div id="leaveStatus"></div>
+
+    <br>
+    <button onclick="logout()">Logout</button>
+  </div>
+
+  <script src="employee.js"></script>
+</body>
+</html>

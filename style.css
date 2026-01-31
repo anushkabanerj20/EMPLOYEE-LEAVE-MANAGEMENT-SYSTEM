@@ -1,0 +1,177 @@
+:root {
+  --primary-blue: #2563eb;   /* blue accent */
+  --dark-text: #111827;      /* near-black */
+  --light-bg: #f9fafb;       /* soft white */
+  --card-bg: #ffffff;
+  --border-gray: #e5e7eb;
+}
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Segoe UI", Roboto, sans-serif;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background-color: var(--light-bg);
+  color: var(--dark-text);
+}
+
+.login-box {
+  background: var(--card-bg);
+  padding: 40px;
+  border-radius: 12px;
+
+  width: 90%;
+  max-width: 1000px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+
+h2 {
+  font-size: 30px;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+
+  font-size: 16px;
+}
+
+button {
+  background-color: var(--primary-blue);
+  color: white;
+
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #1d4ed8;
+}
+
+
+select {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  font-size: 16px;
+}
+
+table {
+  width: 100%;
+  margin: 20px auto;
+  border-collapse: collapse;
+}
+
+th {
+  background-color: #eff6ff;
+  color: var(--primary-blue);
+  font-weight: 600;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid var(--border-gray);
+  text-align: center;
+}
+
+
+.action-btn {
+  padding: 6px 10px;
+  margin: 4px 0;
+  font-size: 13px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.approve {
+  background-color: #16a34a; /* green */
+}
+
+.reject {
+  background-color: #dc2626; /* red */
+}
+
+/* ---------- MOBILE RESPONSIVE ---------- */
+
+@media (max-width: 768px) {
+
+  body {
+    align-items: flex-start;
+    padding: 20px 10px;
+  }
+
+  .login-box {
+    width: 100%;
+    padding: 25px;
+    border-radius: 10px;
+  }
+
+  h2 {
+    font-size: 24px;
+  }
+
+  h3 {
+    font-size: 18px;
+  }
+
+  input, select, button {
+    width: 100%;
+    font-size: 16px;
+  }
+
+  button {
+    padding: 12px;
+  }
+
+  table {
+    display: block;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  th, td {
+    font-size: 13px;
+    padding: 8px;
+  }
+
+  .action-btn {
+    width: 100%;
+    margin: 6px 0;
+  }
+}
+.app-title {
+  text-align: center;
+  font-size: 26px;
+  font-weight: 600;
+  color: #2563eb; /* blue accent */
+  margin-bottom: 5px;
+}
+
+.app-subtitle {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 500;
+  color: #4b5563;
+  margin-bottom: 25px;
+}
+
+
+

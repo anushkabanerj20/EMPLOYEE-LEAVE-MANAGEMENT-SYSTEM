@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta charset="UTF-8">
+  <title>Manager Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="login-box">
+    <h1 class="app-title">Employee Leave Management System</h1>
+    <p class="app-subtitle">HyScaler Assignment</p>
+
+    <h2>Manager Dashboard</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Employee</th>
+          <th>Leave Type</th>
+          <th>From</th>
+          <th>To</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+
+      <tbody id="leaveTable">
+        <!-- rows will be inserted by JavaScript -->
+      </tbody>
+    </table>
+
+    <br>
+    <button onclick="logout()">Logout</button>
+   </div>
+
+  <script src="manager.js"></script>
+</body>
+</html>
